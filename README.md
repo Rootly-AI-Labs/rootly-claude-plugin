@@ -1,13 +1,14 @@
 > [!IMPORTANT]
-> **Moved to [rootlyhq/agent-skills](https://github.com/rootlyhq/agent-skills).**
+> **Replaced by the new Rootly plugin: [rootlyhq/agent-skills](https://github.com/rootlyhq/agent-skills).**
 >
-> This is a legacy repository. Use the canonical repository for new installations,
-> updates, and ongoing Rootly agent-plugin development. Start with the
+> This legacy plugin (v2.2.x) gets no further updates and will be removed from the
+> Claude plugin directory. Install **Rootly** by rootlyhq from the Claude plugin
+> directory instead, then uninstall this one. Start with the
 > [installation guide](https://github.com/rootlyhq/agent-skills/blob/main/docs/install.md).
 >
-> The canonical 1.x plugin is read-only. Legacy write actions are not fully carried
-> over; review the [migration guide](https://github.com/rootlyhq/agent-skills/blob/main/docs/migration.md)
-> and validate your workflows before disabling an existing installation.
+> The new plugin is read-only. Legacy write actions are not fully carried over;
+> review the [migration guide](https://github.com/rootlyhq/agent-skills/blob/main/docs/migration.md)
+> and validate your workflows before removing this plugin.
 >
 > The documentation below is retained for legacy installations.
 

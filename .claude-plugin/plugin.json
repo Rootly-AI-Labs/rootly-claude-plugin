@@ -1,7 +1,7 @@
 {
   "name": "rootly",
-  "version": "2.2.0",
-  "description": "Full-lifecycle incident management from your IDE. Prevent incidents before deploy, respond in real-time, and learn from post-mortems -- powered by Rootly.",
+  "version": "2.2.1",
+  "description": "Replaced by the new Rootly plugin (rootlyhq/agent-skills). Install \"Rootly\" by rootlyhq from the Claude plugin directory instead; this legacy version gets no further updates.",
   "author": {
     "name": "Rootly AI Labs",
     "email": "support@rootly.com",

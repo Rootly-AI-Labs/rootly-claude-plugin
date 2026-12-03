@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.1] - 2026-12-03
+
+### Changed
+- Final legacy release. The plugin is replaced by [rootlyhq/agent-skills](https://github.com/rootlyhq/agent-skills); the description and README tell users to install the new Rootly plugin.
+- `.mcp.json`: the MCP URL adds `?source=claude-plugin-legacy` so Rootly can tell which accounts still use this plugin before it is removed from the directory. You may be asked to log in to Rootly again.
+
 ## [2.2.0] - 2026-05-20
 
 ### Added

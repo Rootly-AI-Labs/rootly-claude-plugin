@@ -6,19 +6,25 @@
   },
   "metadata": {
     "description": "Official Rootly plugins for Claude Code",
-    "version": "2.1.0"
+    "version": "2.2.1"
   },
   "plugins": [
     {
       "name": "rootly",
       "source": "./",
-      "description": "Full-lifecycle incident management: deploy safety, incident response, on-call management, and retrospectives.",
-      "version": "2.1.0",
+      "description": "Legacy Rootly plugin, replaced by rootlyhq/agent-skills.",
+      "version": "2.2.1",
       "author": {
         "name": "Rootly AI Labs"
       },
       "license": "Apache-2.0",
-      "keywords": ["incident-management", "on-call", "sre", "devops", "rootly"]
+      "keywords": [
+        "incident-management",
+        "on-call",
+        "sre",
+        "devops",
+        "rootly"
+      ]
     }
   ]
 }
