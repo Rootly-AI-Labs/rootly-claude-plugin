@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.2.1] - 2026-12-03
 
 ### Changed
-- Final legacy release. The plugin is replaced by [rootlyhq/agent-skills](https://github.com/rootlyhq/agent-skills); the description and README tell users to install the new Rootly plugin.
+- Final legacy release. The plugin is replaced by [rootlyhq/agent-skills](https://github.com/rootlyhq/agent-skills); the description and README tell users how to switch to the new Rootly plugin, including the Claude Code commands.
 - `.mcp.json`: the MCP URL adds `?source=claude-plugin-legacy` so Rootly can tell which accounts still use this plugin before it is removed from the directory. You may be asked to log in to Rootly again.
 
 ## [2.2.0] - 2026-05-20

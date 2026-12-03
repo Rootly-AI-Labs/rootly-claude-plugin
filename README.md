@@ -1,11 +1,20 @@
 > [!IMPORTANT]
 > **Replaced by the new Rootly plugin: [rootlyhq/agent-skills](https://github.com/rootlyhq/agent-skills).**
 >
-> This legacy plugin (v2.2.x) gets no further updates and will be removed from the
-> Claude plugin directory. Install **Rootly** by rootlyhq from the Claude plugin
-> directory instead, then uninstall this one. Start with the
-> [installation guide](https://github.com/rootlyhq/agent-skills/blob/main/docs/install.md).
+> This legacy plugin (v2.2.x) gets no more updates and will be removed from the
+> Claude plugin directory. To switch:
 >
+> - **Claude.ai and Cowork:** install **Rootly** by rootlyhq from the plugin
+>   directory, then remove this one.
+> - **Claude Code:** uninstall this plugin, then install the new one:
+>
+>   ```
+>   /plugin uninstall rootly@claude-plugins-official
+>   /plugin marketplace add rootlyhq/agent-skills
+>   /plugin install rootly@rootly-agent-skills
+>   ```
+>
+> More options are in the [installation guide](https://github.com/rootlyhq/agent-skills/blob/main/docs/install.md).
 > The new plugin is read-only. Legacy write actions are not fully carried over;
 > review the [migration guide](https://github.com/rootlyhq/agent-skills/blob/main/docs/migration.md)
 > and validate your workflows before removing this plugin.
