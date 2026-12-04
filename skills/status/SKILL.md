@@ -1,7 +1,7 @@
 ---
 name: status
 description: Show a compact service health overview including active incidents by severity. Use for a quick health check of your services.
-argument-hint: [service-name]
+argument-hint: '[service-name]'
 disable-model-invocation: true
 allowed-tools:
   - mcp__rootly__*

@@ -1,7 +1,7 @@
 ---
 name: ask
 description: Ask natural language questions about incidents, on-call, services, and reliability data. Translates your question into Rootly API calls and returns structured answers.
-argument-hint: [your question]
+argument-hint: '[your question]'
 disable-model-invocation: true
 allowed-tools:
   - mcp__rootly__*

@@ -351,21 +351,9 @@ This overrides the REST API base URL used by hook scripts. Configure the MCP end
 <details>
 <summary><strong>Local MCP server</strong></summary>
 
-Replace the HTTP transport in `.mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "rootly": {
-      "command": "uvx",
-      "args": ["--from", "rootly-mcp-server", "rootly-mcp-server"],
-      "env": {
-        "ROOTLY_API_TOKEN": "${user_config.ROOTLY_API_TOKEN}"
-      }
-    }
-  }
-}
-```
+To run the Rootly MCP server locally, follow the install steps in the
+[rootly-mcp-server README](https://github.com/rootlyhq/rootly-mcp-server#readme),
+then point the `rootly` entry in `.mcp.json` at your local server.
 </details>
 
 <details>

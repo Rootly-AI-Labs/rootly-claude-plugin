@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.2] - 2026-12-04
+
+### Fixed
+- README and ARCHITECTURE: the local MCP server option links to the rootly-mcp-server install steps instead of showing a command that downloads and runs the package.
+- `hooks/hooks.json`: quote `${CLAUDE_PLUGIN_ROOT}` in hook commands so paths with spaces work.
+- Skills: quote `argument-hint` values in the frontmatter so they read as text, not as a YAML list.
+
 ## [2.2.1] - 2026-12-03
 
 ### Changed

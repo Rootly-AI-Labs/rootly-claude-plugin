@@ -1,7 +1,7 @@
 ---
 name: retro
 description: "[experimental] Generate a structured post-incident retrospective from incident data. Forked-subagent flow may not have MCP access in all Claude Code contexts."
-argument-hint: [incident-id]
+argument-hint: '[incident-id]'
 disable-model-invocation: true
 context: fork
 agent: rootly:retro-analyst

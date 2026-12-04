@@ -1,7 +1,7 @@
 ---
 name: cover
 description: Offer to cover someone else's on-call shift. Lists upcoming shifts on a team or schedule and creates an override placing you on the chosen one after explicit confirmation. Write action - never executes without confirming.
-argument-hint: [optional team-or-schedule-name]
+argument-hint: '[optional team-or-schedule-name]'
 disable-model-invocation: true
 allowed-tools:
   - mcp__rootly__*

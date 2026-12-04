@@ -1,7 +1,7 @@
 ---
 name: alert
 description: Triage a Rootly alert by short ID. Pulls the alert record, its event timeline, related alerts in the same group, and any incident the alert is attached to. Use when a page comes in and you want context before opening Rootly.
-argument-hint: [short-id]
+argument-hint: '[short-id]'
 disable-model-invocation: true
 allowed-tools:
   - mcp__rootly__*

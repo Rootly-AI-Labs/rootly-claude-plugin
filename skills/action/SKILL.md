@@ -1,7 +1,7 @@
 ---
 name: action
 description: Manage incident action items from the terminal. Subcommands - list (default - your open action items) or add <incident> "<summary>" (create one on an incident). Use to capture follow-ups during or after an incident without opening the Rootly UI.
-argument-hint: [list | add <incident> "<summary>"]
+argument-hint: '[list | add <incident> "<summary>"]'
 disable-model-invocation: true
 allowed-tools:
   - mcp__rootly__*

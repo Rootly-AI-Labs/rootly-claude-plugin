@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Official Rootly plugins for Claude Code",
-    "version": "2.2.1"
+    "version": "2.2.2"
   },
   "plugins": [
     {
       "name": "rootly",
       "source": "./",
       "description": "Replaced by the new Rootly plugin (rootlyhq/agent-skills), which adds Rootly skills. This legacy version gets no more updates. In Claude Code: /plugin marketplace add rootlyhq/agent-skills, then /plugin install rootly@rootly-agent-skills.",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "author": {
         "name": "Rootly AI Labs"
       },

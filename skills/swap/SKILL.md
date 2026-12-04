@@ -1,7 +1,7 @@
 ---
 name: swap
 description: Request someone to cover one of your upcoming on-call shifts. Lists your shifts, helps identify a candidate based on availability, and creates an override after explicit confirmation. Write action - never executes without confirming.
-argument-hint: [optional shift selector — date or "next"]
+argument-hint: '[optional shift selector — date or "next"]'
 disable-model-invocation: true
 allowed-tools:
   - mcp__rootly__*

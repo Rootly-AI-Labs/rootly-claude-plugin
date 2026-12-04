@@ -137,20 +137,9 @@ This file references Rootly's hosted MCP server. The plugin does not bundle a se
 
 **Alternative configurations** (also documented in the README for advanced users):
 - **CLI setup**: `claude mcp add rootly --transport http https://mcp.rootly.com/mcp --header "Authorization: Bearer YOUR_TOKEN"`
-- **Local MCP server** (for self-hosted Rootly or offline use):
-  ```json
-  {
-    "mcpServers": {
-      "rootly": {
-        "command": "uvx",
-        "args": ["--from", "rootly-mcp-server", "rootly-mcp-server"],
-        "env": {
-          "ROOTLY_API_TOKEN": "${user_config.ROOTLY_API_TOKEN}"
-        }
-      }
-    }
-  }
-  ```
+- **Local MCP server** (for self-hosted Rootly or offline use): run the server locally
+  by following the [rootly-mcp-server README](https://github.com/rootlyhq/rootly-mcp-server#readme),
+  then point the `rootly` entry in `.mcp.json` at it.
 
 ### 4. Skills (Slash Commands)
 

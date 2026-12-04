@@ -1,7 +1,7 @@
 ---
 name: lookup
 description: Look up a service, team, or catalog entity in Rootly. Returns owner, on-call, recent reliability, dependencies, and any active incidents. Use when something breaks and the first question is who owns this.
-argument-hint: [service-or-team-name]
+argument-hint: '[service-or-team-name]'
 disable-model-invocation: true
 allowed-tools:
   - mcp__rootly__*

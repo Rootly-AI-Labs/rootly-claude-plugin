@@ -1,7 +1,7 @@
 ---
 name: brief
 description: Generate a concise stakeholder brief for an incident. Creates executive summary with key details, impact, timeline, and current status.
-argument-hint: [incident-id]
+argument-hint: '[incident-id]'
 disable-model-invocation: true
 allowed-tools:
   - mcp__rootly__*

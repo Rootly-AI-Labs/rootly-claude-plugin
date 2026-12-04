@@ -1,7 +1,7 @@
 ---
 name: trend
 description: Reliability trend summary for a service, team, or the whole org. Reports incident volume, severity mix, and MTTR direction over a window (default 30 days). Use for standups, 1-on-1s, or quarterly reviews.
-argument-hint: [service-or-team-name | "all"]
+argument-hint: '[service-or-team-name | "all"]'
 disable-model-invocation: true
 allowed-tools:
   - mcp__rootly__*

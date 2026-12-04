@@ -1,7 +1,7 @@
 ---
 name: deploy-check
 description: "[experimental] Evaluate deployment risk by analyzing code changes against incident history, active incidents, and on-call readiness. Forked-subagent flow may not have MCP access in all Claude Code contexts."
-argument-hint: [branch-name]
+argument-hint: '[branch-name]'
 disable-model-invocation: true
 context: fork
 agent: rootly:deploy-guardian

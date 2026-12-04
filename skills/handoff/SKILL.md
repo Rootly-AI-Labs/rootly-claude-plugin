@@ -1,7 +1,7 @@
 ---
 name: handoff
 description: Prepare an incident or on-call handoff document. Creates structured summary for shift changes or incident commander transitions.
-argument-hint: [incident-id]
+argument-hint: '[incident-id]'
 disable-model-invocation: true
 allowed-tools:
   - mcp__rootly__*

@@ -1,7 +1,7 @@
 ---
 name: respond
 description: "[experimental] Investigate and respond to a production incident. Pulls context, finds similar past incidents, suggests solutions, and enables coordination. Forked-subagent flow may not have MCP access in all Claude Code contexts -- prefer /rootly:status + /rootly:brief for now."
-argument-hint: [incident-id]
+argument-hint: '[incident-id]'
 disable-model-invocation: true
 context: fork
 agent: rootly:incident-investigator
