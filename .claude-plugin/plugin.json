@@ -1,24 +1,15 @@
 {
   "name": "rootly",
-  "version": "2.2.2",
+  "version": "2.2.3",
   "description": "Replaced by the new Rootly plugin (rootlyhq/agent-skills), which adds Rootly skills. This legacy version gets no more updates. In Claude Code: /plugin marketplace add rootlyhq/agent-skills, then /plugin install rootly@rootly-agent-skills.",
   "author": {
     "name": "Rootly AI Labs",
-    "email": "support@rootly.com",
     "url": "https://rootly.com"
   },
   "homepage": "https://rootly.com/integrations/claude",
   "privacyPolicyUrl": "https://rootly.com/legal/privacy",
   "repository": "https://github.com/Rootly-AI-Labs/rootly-claude-plugin",
   "license": "Apache-2.0",
-  "userConfig": {
-    "ROOTLY_API_TOKEN": {
-      "title": "Rootly API Token (optional)",
-      "description": "Optional: Rootly API token for hook scripts. Leave blank to use OAuth2 for MCP access (recommended).",
-      "type": "string",
-      "sensitive": true
-    }
-  },
   "keywords": [
     "incident-management",
     "on-call",

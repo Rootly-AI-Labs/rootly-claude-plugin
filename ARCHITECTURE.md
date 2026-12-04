@@ -1,5 +1,7 @@
 # Rootly Claude Plugin - Architecture Overview
 
+> **Note:** since 2.2.3 the plugin ships no hooks or hook scripts, and has no `userConfig`. The sections about them describe earlier versions.
+
 ## Overview
 
 This Claude Code plugin layers opinionated, developer-friendly workflows on top of Rootly's MCP server for the full incident lifecycle: prevent, respond, learn. The implementation is primarily prompt engineering and workflow orchestration. Incident data flows through the Rootly MCP server at `mcp.rootly.com`, while hooks use minimal direct REST API calls for low-latency checks.

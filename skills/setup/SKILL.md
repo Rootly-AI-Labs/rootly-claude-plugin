@@ -35,14 +35,7 @@ Call `mcp__rootly__getCurrentUser` to confirm your identity.
 > 2. Try disconnecting and reconnecting the MCP server: `/mcp` > find Rootly > disconnect > reconnect
 > 3. Check that your browser can reach `https://rootly.com/oauth/authorize`
 >
-> **Fallback: API Token (for hook scripts or environments without browser access)**
->
-> Hook scripts (active-incident warnings on commit/push) still need an API token:
-> 1. Go to your Rootly dashboard: **Settings > API Keys**
-> 2. Create a new API key
-> 3. Provide the token through the plugin's userConfig prompt, or `export ROOTLY_API_TOKEN="..."`
->
-> API tokens are optional for MCP commands -- OAuth2 is the recommended auth method.
+> This plugin authenticates with OAuth2 only; no API token is needed.
 
 Then stop here -- no further steps possible without working authentication.
 
@@ -82,7 +75,3 @@ Once setup is complete, display:
 > | `/rootly:ask [question]` | Ask questions about your incident data |
 > | `/rootly:brief [incident-id]` | Generate stakeholder brief for executives |
 > | `/rootly:handoff [incident-id]` | Prepare incident or on-call handoff docs |
->
-> Hooks are active:
-> - **Session start**: Connection validation (already ran)
-> - **Pre-commit/push**: Active critical incident warnings (requires API token in plugin config)
