@@ -163,7 +163,6 @@ name: setup
 description: Set up the Rootly plugin. Checks for API token, verifies MCP server connection, and guides through configuration. Run this after installing the plugin.
 disable-model-invocation: true
 allowed-tools:
-  - Bash
   - mcp__rootly__*
 ```
 
@@ -197,7 +196,10 @@ disable-model-invocation: true
 context: fork
 agent: rootly:deploy-guardian
 allowed-tools:
-  - Bash
+  - Bash(git diff:*)
+  - Bash(git branch:*)
+  - Bash(git log:*)
+  - Bash(git rev-parse:*)
   - mcp__rootly__*
 ```
 
@@ -250,7 +252,6 @@ disable-model-invocation: true
 context: fork
 agent: rootly:incident-investigator
 allowed-tools:
-  - Bash
   - mcp__rootly__*
 ```
 

@@ -41,7 +41,7 @@ Identify which files and components are affected by the changes.
 Determine which Rootly service(s) these changes map to, using this resolution chain (in priority order):
 
 1. **Check `.claude/rootly-config.json`** in the project root -- if it exists, use the `services` field
-2. **Match repo name**: Use the git repo name (from `basename $(git rev-parse --show-toplevel)`) to search for matching Rootly services via `mcp__rootly__search_incidents`
+2. **Match repo name**: Use the git repo name (run `git rev-parse --show-toplevel` and take the last folder name) to search for matching Rootly services via `mcp__rootly__search_incidents`
 3. **Ask the user**: If neither method works, ask which service(s) this repo maps to
 
 ### 3. Search Incident History
