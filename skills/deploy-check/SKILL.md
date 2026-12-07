@@ -6,7 +6,10 @@ disable-model-invocation: true
 context: fork
 agent: rootly:deploy-guardian
 allowed-tools:
-  - Bash
+  - Bash(git diff:*)
+  - Bash(git branch:*)
+  - Bash(git log:*)
+  - Bash(git rev-parse:*)
   - mcp__rootly__*
 ---
 

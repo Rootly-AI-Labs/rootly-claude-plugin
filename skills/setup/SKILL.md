@@ -3,7 +3,6 @@ name: setup
 description: Set up the Rootly plugin. Verifies MCP server connection via OAuth2 or API token and guides through configuration. Run this after installing the plugin.
 disable-model-invocation: true
 allowed-tools:
-  - Bash
   - mcp__rootly__*
 ---
 
